@@ -16,7 +16,7 @@
         .header-table {
             border-bottom: 3px double #003366;
             background-color: #F0F2F5;
-        }
+             }
         .header-table a {
             color: #003366;
             text-decoration: none;
@@ -26,7 +26,7 @@
             text-decoration: underline;
         }
         .main-body {
-               min-height: 500px;
+            min-height: 500px;
         }
         .profile-pic {
             border: 2px solid #003366;
@@ -49,8 +49,8 @@
             border: 2px outset #CCCCCC;
             margin: 0 10px;
             display: inline-block;
-            cursor: pointer;
-             }
+             cursor: pointer;
+        }
         .btn-medical { background-color: #003366; }
         .btn-trade { background-color: #4A5568; }
         .portal-btn:active { border: 2px inset #CCCCCC; }
@@ -67,7 +67,7 @@
     </style>
 </head>
 <body>
-     <!-- Top Corporate Header -->
+    <!-- Top Corporate Header -->
     <table width="100%" class="header-table" cellpadding="15" cellspacing="0">
         <tr>
             <td>
@@ -84,7 +84,8 @@
             </td>
         </tr>
     </table>
-     <!-- Main Content Layout Table -->
+
+    <!-- Main Content Layout Table -->
     <table width="100%" cellpadding="20" cellspacing="0" border="0" class="main-body">
         <tr>
             <!-- Left Information Column -->
@@ -92,8 +93,7 @@
                 <a name="about"></a>
                 <h2>Industry-Standard Client &amp; Patient Dispatch</h2>
                 <p><b>Candid Schedule</b> provides automated, highly structured intake matrices built to protect business timelines. Engineered by <b>Vortexsonicmetrics LLC</b>, our layout is optimized for high readability, ensuring swift operation for medical desk coordinators and field subcontractors alike.</p>
-                
-                <!-- Image Section with Real Human Smiling -->
+                 <!-- Image Section with Real Human Smiling -->
                 <table cellpadding="5" cellspacing="0" border="0">
                     <tr>
                         <td>
@@ -109,14 +109,14 @@
                         </td>
                     </tr>
                 </table>
-                 <!-- Strict Same-Day Cancellation Notice -->
+
+                <!-- Strict Same-Day Cancellation Notice -->
                 <div class="policy-box">
                     <b>SYSTEM DISCLOSURE: Same-Day Cancellation Rules</b><br>
                     Cancellations processed less than 24 hours prior to the scheduled slot are subject to an immediate processing fee. Patients and clients are permitted a maximum of two automated late fee assessments. Upon a third late event, online modification privileges are permanently suspended, and the account must contact the central office administration directly. See our <a href="terms.html" style="color: #9B2C2C; font-weight: bold;">Terms &amp; Liability Waiver</a> for full details.
                 </div>
             </td>
-
-            <!-- Right Sidebar / Live Operational Booking Portal Column -->
+             <!-- Right Sidebar / Live Operational Booking Portal Column -->
             <td width="40%" valign="top" bgcolor="#F9F9F9" style="border-left: 1px solid #DDDDDD;">
                 <a name="portal"></a>
                 <div class="portal-panel">
@@ -125,7 +125,7 @@
                     
                     <!-- Dynamic Buttons -->
                     <button class="portal-btn btn-medical" onclick="loadPortal('medical')">Medical Portal</button>
-                    <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade Portal</button>
+                     <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade Portal</button>
                 </div>
 
                 <!-- The Interactive Embedded Iframe Framework -->
@@ -138,13 +138,18 @@
                     <tr>
                         <td bgcolor="#FFFFFF">
                             <iframe id="scheduler-frame" src="about:blank" width="100%" height="500" frameBorder="0" style="display:none; background:#FFFFFF;"></iframe>
-                             <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
-                                <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
+                            
+                            <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
+                                 <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
                             </div>
-                             <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
-                                <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
-                            </div>
-                            er -->
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Footer -->
     <table width="100%" bgcolor="#003366" cellpadding="12" cellspacing="0">
         <tr>
             <td align="center">
@@ -162,11 +167,15 @@
             
             frame.style.display = "block";
             placeholder.style.display = "none";
-            
             if (type === 'medical') {
                 title.innerText = "Medical & Dental Division — Compliance & Recall Consultation";
                 frame.src = "https://cal.com"; 
             } else if (type === 'trade') {
                 title.innerText = "Secure Trade Portal (Plumbing, Electrical, & Contracting)";
                 frame.src = "https://cal.com"; 
-            
+            }
+        }
+    </script>
+
+</body>
+</html>
