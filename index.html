@@ -17,7 +17,7 @@
             border-bottom: 3px double #003366;
             background-color: #F0F2F5;
         }
-       .header-table a {
+        .header-table a {
             color: #003366;
             text-decoration: none;
             font-weight: bold;
@@ -26,7 +26,7 @@
             text-decoration: underline;
         }
         .main-body {
-            min-height: 500px;
+               min-height: 500px;
         }
         .profile-pic {
             border: 2px solid #003366;
@@ -39,7 +39,7 @@
             border: 1px solid #CCCCCC;
             padding: 15px;
             text-align: center;
-           margin-bottom: 20px;
+            margin-bottom: 20px;
         }
         .portal-btn {
             padding: 10px 20px;
@@ -50,7 +50,7 @@
             margin: 0 10px;
             display: inline-block;
             cursor: pointer;
-        }
+             }
         .btn-medical { background-color: #003366; }
         .btn-trade { background-color: #4A5568; }
         .portal-btn:active { border: 2px inset #CCCCCC; }
@@ -64,11 +64,10 @@
             font-size: 13px;
             margin-top: 15px;
         }
-        </style>
+    </style>
 </head>
 <body>
-
-    <!-- Top Corporate Header -->
+     <!-- Top Corporate Header -->
     <table width="100%" class="header-table" cellpadding="15" cellspacing="0">
         <tr>
             <td>
@@ -79,14 +78,13 @@
                 <font size="2">
                     <a href="#about">About Our Systems</a> | 
                     <a href="#portal">Access Portal</a> | 
-                    <a href="faq.html">FAQ</a> |
+                    <a href="faq.html">FAQ</a> | 
                     <a href="terms.html">Terms &amp; Waiver</a>
                 </font>
             </td>
         </tr>
     </table>
-
-    <!-- Main Content Layout Table -->
+     <!-- Main Content Layout Table -->
     <table width="100%" cellpadding="20" cellspacing="0" border="0" class="main-body">
         <tr>
             <!-- Left Information Column -->
@@ -104,15 +102,14 @@
                         <td valign="top" style="padding-left: 15px;">
                             <font color="#003366"><b>Core Operational Capabilities:</b></font>
                             <ul>
-                               <li><b>Medical Screenings:</b> Automatic cyclic recall tracking for annual checkups and breast mammogram appointments based on last visit records.</li>
+                               <li><b>Medical &amp; Dental Recalls:</b> Automatic cyclic recall tracking based on last visit dates for primary care physicals, dental cleanings, specialist follow-ups, and breast mammogram screenings.</li>
                                <li><b>Trade Dispatches:</b> Rapid site mapping and automated SMS reminders for plumbing, electrical, and structural crews.</li>
                                <li><b>Revenue Protection:</b> Strict system-enforced same-day cancellation terms.</li>
                             </ul>
                         </td>
                     </tr>
                 </table>
-
-                <!-- Strict Same-Day Cancellation Notice -->
+                 <!-- Strict Same-Day Cancellation Notice -->
                 <div class="policy-box">
                     <b>SYSTEM DISCLOSURE: Same-Day Cancellation Rules</b><br>
                     Cancellations processed less than 24 hours prior to the scheduled slot are subject to an immediate processing fee. Patients and clients are permitted a maximum of two automated late fee assessments. Upon a third late event, online modification privileges are permanently suspended, and the account must contact the central office administration directly. See our <a href="terms.html" style="color: #9B2C2C; font-weight: bold;">Terms &amp; Liability Waiver</a> for full details.
@@ -141,21 +138,17 @@
                     <tr>
                         <td bgcolor="#FFFFFF">
                             <iframe id="scheduler-frame" src="about:blank" width="100%" height="500" frameBorder="0" style="display:none; background:#FFFFFF;"></iframe>
-                            
-                            <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
+                             <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
                                 <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
                             </div>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
-     <!-- Footer -->
+                             <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
+                                <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
+                            </div>
+                            er -->
     <table width="100%" bgcolor="#003366" cellpadding="12" cellspacing="0">
         <tr>
             <td align="center">
-                <font size="1" color="#FFFFFF">&copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | <a href="terms.html" style="color: #FFFFFF;">Service Level Agreement &amp; Liability Waiver</a></font>
+                <font size="1" color="#FFFFFF">&copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | <a href="faq.html" style="color: #FFFFFF;">FAQ</a> | <a href="terms.html" style="color: #FFFFFF;">Service Level Agreement &amp; Liability Waiver</a></font>
             </td>
         </tr>
     </table>
@@ -171,14 +164,9 @@
             placeholder.style.display = "none";
             
             if (type === 'medical') {
-                title.innerText = "Medical Division — Compliance Evaluation & Waitlist";
-                frame.src = "https://zoho.com"; 
+                title.innerText = "Medical & Dental Division — Compliance & Recall Consultation";
+                frame.src = "https://cal.com"; 
             } else if (type === 'trade') {
                 title.innerText = "Secure Trade Portal (Plumbing, Electrical, & Contracting)";
                 frame.src = "https://cal.com"; 
-            }
-        }
-      </script>
-
-</body>
-</html>
+            
