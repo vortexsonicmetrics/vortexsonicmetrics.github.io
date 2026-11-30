@@ -1,781 +1,183 @@
-<!-- Main Header -->
-<header style="text-align: center; padding: 2rem 1rem; border-bottom: 1px solid #e2e8f0; font-family: system-ui, -apple-system, sans-serif;">
-  <h1 style="font-size: 2.2rem; font-weight: 800; color: #0f172a; margin: 0;">
-    Vortex Sonic Metrics LLC
-  </h1>
-  
-  <!-- Pricing Banner in Bold Green -->
-  <div style="margin-top: 0.75rem; font-size: 1.25rem; font-weight: 700; color: #059669;">
-    Service Pricing: $499 Setup Fee <span style="color: #64748b; font-weight: 400;">+</span> $299/month
-  </div>
-</header>
-<style>
-  .avatar-container {
-    display: flex;
-    gap: 20px;
-    align-items: center;
-  }
-  .avatar-card {
-    text-align: center;
-    font-family: sans-serif;
-  }
-  .avatar-img {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid #000;
-  }
-</style>
-
-<!-- Active System Fleet Operators Container -->
-<style>
-  .avatar-container {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    flex-wrap: wrap;
-    margin: 2rem 0;
-    font-family: system-ui, -apple-system, sans-serif;
-  }
-  .avatar-card {
-    text-align: center;
-    max-width: 180px;
-  }
-  .avatar-img {
-    width: 110px;
-    height: 110px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #e2e8f0;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-  }
-  .avatar-card h3 {
-    margin: 0.75rem 0 0.25rem 0;
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: #0f172a;
-  }
-  .avatar-card p {
-    margin: 0;
-    font-size: 0.85rem;
-    color: #475569;
-    line-height: 1.3;
-  }
-</style>
-
-<div class="avatar-container">
-  <!-- Elena K. -->
-  <div class="avatar-card">
-    <img 
-      class="avatar-img" 
-      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" 
-      alt="Elena K. - Nassau Commercial Electrical"
-    >
-    <h3>Elena K.</h3>
-    <p>Nassau Commercial Electrical</p>
-  </div>
-
-  <!-- Marcus T. -->
-  <div class="avatar-card">
-    <img 
-      class="avatar-img" 
-      src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" 
-      alt="Marcus T. - NYC Mechanical Contracting"
-    >
-    <h3>Marcus T.</h3>
-    <p>NYC Mechanical Contracting</p>
-  </div>
-
-  <!-- David R. -->
-  <div class="avatar-card">
-    <img 
-      class="avatar-img" 
-      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" 
-      alt="David R. - Suffolk Plumbing Systems"
-    >
-    <h3>David R.</h3>
-    <p>Suffolk Plumbing Systems</p>
-  </div>
-
-  <!-- New Team Member (e.g., Maya J. - Queens Facilities & HVAC) -->
-  <div class="avatar-card">
-    <img 
-      class="avatar-img" 
-      src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=300&q=80" 
-      alt="Maya J. - Queens Facilities Operations"
-    >
-    <h3>Maya J.</h3>
-    <p>Queens Facilities Operations</p>
-  </div>
-</div>
-</div>
-<style>
-  :root {
-    --primary: #059669;
-    --primary-hover: #047857;
-    --bg-light: #f8fafc;
-    --text-dark: #0f172a;
-    --border: #e2e8f0;
-  }
-
-  .candidtime-container {
-    max-width: 900px;
-    margin: 2rem auto;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: var(--text-dark);
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
-    overflow: hidden;
-  }
-
-  .b2b-info-banner {
-    background: #f1f5f9;
-    padding: 1.5rem;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .b2b-info-banner h3 {
-    margin: 0 0 0.5rem 0;
-    font-size: 1.25rem;
-  }
-
-  .b2b-info-banner p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #475569;
-    line-height: 1.5;
-  }
-
-  .demo-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    padding: 1.5rem;
-  }
-
-  @media (max-width: 768px) {
-    .demo-grid { grid-template-columns: 1fr; }
-  }
-
-  .section-title {
-    font-weight: 600;
-    margin-bottom: 1rem;
-    font-size: 1rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: #64748b;
-  }
-
-  /* Calendar Styling */
-  .calendar-picker {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 8px;
-    text-align: center;
-  }
-
-  .day-header {
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: #94a3b8;
-    padding-bottom: 4px;
-  }
-
-  .calendar-day {
-    padding: 10px 0;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: 500;
-    transition: all 0.2s ease;
-  }
-
-  .calendar-day:hover:not(.disabled) {
-    border-color: var(--primary);
-    background: #ecfdf5;
-  }
-
-  .calendar-day.selected {
-    background: var(--primary);
-    color: #ffffff;
-    border-color: var(--primary);
-  }
-
-  .calendar-day.disabled {
-    color: #cbd5e1;
-    cursor: not-allowed;
-    background: #f8fafc;
-  }
-
-  /* Time Slot Picker */
-  .time-slots {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    max-height: 250px;
-    overflow-y: auto;
-  }
-
-  .slot-btn {
-    padding: 12px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: #fff;
-    cursor: pointer;
-    font-size: 0.95rem;
-    font-weight: 500;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    transition: all 0.2s ease;
-  }
-
-  .slot-btn:hover {
-    border-color: var(--primary);
-    background: #f0fdf4;
-  }
-
-  .slot-btn.selected {
-    border-color: var(--primary);
-    background: var(--primary);
-    color: white;
-  }
-
-  .slot-btn span.badge {
-    font-size: 0.75rem;
-    padding: 2px 8px;
-    border-radius: 12px;
-    background: #e2e8f0;
-    color: #334155;
-  }
-
-  .slot-btn.selected span.badge {
-    background: rgba(255,255,255,0.2);
-    color: white;
-  }
-
-  /* Booking Confirmation Box */
-  .confirm-bar {
-    padding: 1rem 1.5rem;
-    background: #f8fafc;
-    border-top: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .submit-btn {
-    background: var(--primary);
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 6px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.2s ease;
-  }
-
-  .submit-btn:hover {
-    background: var(--primary-hover);
-  }
-
-  .submit-btn:disabled {
-    background: #cbd5e1;
-    cursor: not-allowed;
-  }
-</style>
-
-<!-- CandidTime™ B2B Scheduling Gateway Container -->
-<div class="candidtime-container" style="max-width: 900px; margin: 2rem auto; font-family: system-ui, -apple-system, sans-serif; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); overflow: hidden;">
-  
-  <!-- Container Header -->
-  <div style="background: #f8fafc; padding: 1.5rem; border-bottom: 1px solid #e2e8f0;">
-    <h3 style="margin: 0 0 0.5rem 0; font-size: 1.25rem; color: #0f172a;">CandidTime™ Automated B2B Dispatch & Scheduling</h3>
-    <p style="margin: 0; color: #475569; font-size: 0.95rem; line-height: 1.5;">
-      Empower trade contractors and enterprise clients to lock in real-time technical dispatch slots instantly.
-    </p>
-  </div>
-
-  <!-- Main 2-Column Grid -->
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; padding: 1.5rem;">
-    
-    <!-- Column 1: Date Picker -->
-    <div>
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-        <div style="font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">
-          1. Select Dispatch Date
-        </div>
-        <div style="font-size: 0.95rem; font-weight: 700; color: #059669;">
-          October 2026
-        </div>
-      </div>
-
-      <div class="calendar-grid" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; text-align: center;">
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">S</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">M</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">T</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">W</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">T</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">F</div>
-        <div style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">S</div>
-
-        <div style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; color: #cbd5e1; background: #f8fafc;">27</div>
-        <div style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; color: #cbd5e1; background: #f8fafc;">28</div>
-        <div style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; color: #cbd5e1; background: #f8fafc;">29</div>
-        <div style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; color: #cbd5e1; background: #f8fafc;">30</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candid Schedule | Vortexsonicmetrics LLC</title>
+    <style>
+        /* Retro Blue & Silver Corporate Theme */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #FFFFFF;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+        .header-table {
+            border-bottom: 3px double #003366;
+            background-color: #F0F2F5;
+        }
+       .header-table a {
+            color: #003366;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .header-table a:hover {
+            text-decoration: underline;
+        }
+        .main-body {
+            min-height: 500px;
+        }
+        .profile-pic {
+            border: 2px solid #003366;
+            padding: 2px;
+            background-color: #FFFFFF;
+        }
+        /* Portal Control Panel Styling */
+        .portal-panel {
+            background-color: #F0F2F5;
+            border: 1px solid #CCCCCC;
+            padding: 15px;
+            text-align: center;
+           margin-bottom: 20px;
+        }
+        .portal-btn {
+            padding: 10px 20px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            border: 2px outset #CCCCCC;
+            margin: 0 10px;
+            display: inline-block;
+            cursor: pointer;
+        }
+        .btn-medical { background-color: #003366; }
+        .btn-trade { background-color: #4A5568; }
+        .portal-btn:active { border: 2px inset #CCCCCC; }
         
-        <!-- Selectable Days -->
-        <div class="date-cell" onclick="selectDate(this, 'Oct 1, 2026')" style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; cursor: pointer; font-weight: 500; background: #ffffff;">1</div>
-        <div class="date-cell" onclick="selectDate(this, 'Oct 2, 2026')" style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; cursor: pointer; font-weight: 500; background: #ffffff;">2</div>
-        <div class="date-cell" onclick="selectDate(this, 'Oct 3, 2026')" style="padding: 10px 0; border: 1px solid #e2e8f0; border-radius: 6px; cursor: pointer; font-weight: 500; background: #ffffff;">3</div>
-      </div>
-    </div>
+        /* Policy Banner */
+        .policy-box {
+            background-color: #FFF5F5;
+            border: 1px solid #FEB2B2;
+            color: #9B2C2C;
+            padding: 10px;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+        </style>
+</head>
+<body>
 
-    <!-- Column 2: Time Slots -->
-    <div>
-      <div style="font-weight: 600; margin-bottom: 1rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">
-        2. Choose Live Routing Block
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <button class="slot-btn" type="button" onclick="selectSlot(this, '08:00 AM - 10:00 AM (NYC Core)')" style="padding: 12px; border: 1px solid #e2e8f0; border-radius: 6px; background: #ffffff; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem;">
-          <span>08:00 AM - 10:00 AM</span>
-          <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: #e2e8f0; color: #334155;">NYC Core</span>
-        </button>
-        <button class="slot-btn" type="button" onclick="selectSlot(this, '10:30 AM - 12:30 PM (Nassau Zone)')" style="padding: 12px; border: 1px solid #e2e8f0; border-radius: 6px; background: #ffffff; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem;">
-          <span>10:30 AM - 12:30 PM</span>
-          <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: #e2e8f0; color: #334155;">Nassau Zone</span>
-        </button>
-        <button class="slot-btn" type="button" onclick="selectSlot(this, '01:30 PM - 03:30 PM (Suffolk Zone)')" style="padding: 12px; border: 1px solid #e2e8f0; border-radius: 6px; background: #ffffff; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem;">
-          <span>01:30 PM - 03:30 PM</span>
-          <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: #e2e8f0; color: #334155;">Suffolk Zone</span>
-        </button>
-        <button class="slot-btn" type="button" onclick="selectSlot(this, '04:00 PM - 06:00 PM (Express 24/7)')" style="padding: 12px; border: 1px solid #e2e8f0; border-radius: 6px; background: #ffffff; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem;">
-          <span>04:00 PM - 06:00 PM</span>
-          <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: #059669; color: #ffffff;">Express 24/7</span>
-        </button>
-      </div>
-    </div>
+    <!-- Top Corporate Header -->
+    <table width="100%" class="header-table" cellpadding="15" cellspacing="0">
+        <tr>
+            <td>
+                <font size="6" color="#003366"><b>Candid Schedule</b></font><br>
+                <font size="2" color="#555555">A Division of Vortexsonicmetrics LLC | Enterprise Scheduling Infrastructure</font>
+            </td>
+            <td align="right" valign="bottom">
+                <font size="2">
+                    <a href="#about">About Our Systems</a> | 
+                    <a href="#portal">Access Portal</a> | 
+                    <a href="terms.html">Terms &amp; Waiver</a>
+                </font>
+            </td>
+        </tr>
+    </table>
 
-  <!-- Bottom Action Bar (No Prices Shown) -->
-  <div style="padding: 1rem 1.5rem; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-    <div id="selectionSummary" style="font-size: 0.9rem; color: #475569;">
-      Select a date and time slot above to activate schedule.
-    </div>
-    <button id="bookBtn" type="button" disabled onclick="confirmBooking()" style="background: #94a3b8; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: not-allowed; transition: all 0.2s;">
-      1-Click Schedule
-    </button>
-  </div>
-</div>
+    <!-- Main Content Layout Table -->
+    <table width="100%" cellpadding="20" cellspacing="0" border="0" class="main-body">
+        <tr>
+            <!-- Left Information Column -->
+            <td width="60%" valign="top">
+                <a name="about"></a>
+                <h2>Industry-Standard Client &amp; Patient Dispatch</h2>
+                <p><b>Candid Schedule</b> provides automated, highly structured intake matrices built to protect business timelines. Engineered by <b>Vortexsonicmetrics LLC</b>, our layout is optimized for high readability, ensuring swift operation for medical desk coordinators and field subcontractors alike.</p>
+                
+                <!-- Image Section with Real Human Smiling -->
+                <table cellpadding="5" cellspacing="0" border="0">
+                    <tr>
+                        <td>
+                            <img src="https://unsplash.com" alt="Professional Staff Smiling" width="320" class="profile-pic">
+                        </td>
+                        <td valign="top" style="padding-left: 15px;">
+                            <font color="#003366"><b>Core Operational Capabilities:</b></font>
+                            <ul>
+                               <li><b>Medical Screenings:</b> Automatic cyclic recall tracking for annual checkups and breast mammogram appointments based on last visit records.</li>
+                               <li><b>Trade Dispatches:</b> Rapid site mapping and automated SMS reminders for plumbing, electrical, and structural crews.</li>
+                               <li><b>Revenue Protection:</b> Strict system-enforced same-day cancellation terms.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </table>
 
-<script>
-  let activeDate = null;
-  let activeSlot = null;
+                <!-- Strict Same-Day Cancellation Notice -->
+                <div class="policy-box">
+                    <b>SYSTEM DISCLOSURE: Same-Day Cancellation Rules</b><br>
+                    Cancellations processed less than 24 hours prior to the scheduled slot are subject to an immediate processing fee. Patients and clients are permitted a maximum of two automated late fee assessments. Upon a third late event, online modification privileges are permanently suspended, and the account must contact the central office administration directly. See our <a href="terms.html" style="color: #9B2C2C; font-weight: bold;">Terms &amp; Liability Waiver</a> for full details.
+                </div>
+            </td>
 
-  // Insert your Stripe Payment Link URL here:
-  const STRIPE_PAYMENT_URL = 'https://buy.stripe.com/YOUR_STRIPE_LINK_HERE';
+            <!-- Right Sidebar / Live Operational Booking Portal Column -->
+            <td width="40%" valign="top" bgcolor="#F9F9F9" style="border-left: 1px solid #DDDDDD;">
+                <a name="portal"></a>
+                <div class="portal-panel">
+                    <h3>Interactive Booking Gateway</h3>
+                    <p><font size="2">Select an industry division below to load the secure, real-time intake engine inside this pane.</font></p>
+                    
+                    <!-- Dynamic Buttons -->
+                    <button class="portal-btn btn-medical" onclick="loadPortal('medical')">Medical Portal</button>
+                    <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade Portal</button>
+                </div>
 
-  function selectDate(el, dateStr) {
-    document.querySelectorAll('.date-cell').forEach(d => {
-      d.style.background = '#ffffff';
-      d.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeDate = dateStr;
-    updateStatus();
-  }
+                <!-- The Interactive Embedded Iframe Framework -->
+                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#CCCCCC">
+                    <tr>
+                        <td bgcolor="#003366" style="padding: 8px;">
+                            <font color="#FFFFFF" size="2"><b><span id="portal-title">System Ready — Select Portal</span></b></font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#FFFFFF">
+                            <iframe id="scheduler-frame" src="about:blank" width="100%" height="500" frameBorder="0" style="display:none; background:#FFFFFF;"></iframe>
+                            
+                            <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
+                                <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+     <!-- Footer -->
+    <table width="100%" bgcolor="#003366" cellpadding="12" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font size="1" color="#FFFFFF">&copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | <a href="terms.html" style="color: #FFFFFF;">Service Level Agreement &amp; Liability Waiver</a></font>
+            </td>
+        </tr>
+    </table>
 
-  function selectSlot(el, slotStr) {
-    document.querySelectorAll('.slot-btn').forEach(b => {
-      b.style.background = '#ffffff';
-      b.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeSlot = slotStr;
-    updateStatus();
-  }
+    <!-- JavaScript Engine to Switch Choices Natively -->
+    <script>
+        function loadPortal(type) {
+            var frame = document.getElementById('scheduler-frame');
+            var placeholder = document.getElementById('placeholder-message');
+            var title = document.getElementById('portal-title');
+            
+            frame.style.display = "block";
+            placeholder.style.display = "none";
+            
+            if (type === 'medical') {
+                title.innerText = "Medical Division — Compliance Evaluation & Waitlist";
+                frame.src = "https://zoho.com"; 
+            } else if (type === 'trade') {
+                title.innerText = "Secure Trade Portal (Plumbing, Electrical, & Contracting)";
+                frame.src = "https://cal.com"; 
+            }
+        }
+      </script>
 
-  function updateStatus() {
-    const summary = document.getElementById('selectionSummary');
-    const btn = document.getElementById('bookBtn');
-
-    if (activeDate && activeSlot) {
-      summary.innerHTML = `<span style="color: #059669; font-weight: 600;">Selected:</span> ${activeDate} @ ${activeSlot}`;
-      btn.disabled = false;
-      btn.style.background = '#059669';
-      btn.style.cursor = 'pointer';
-    } else if (activeDate) {
-      summary.innerHTML = `Selected Date: <strong>${activeDate}</strong> (Now select a routing block)`;
-    } else if (activeSlot) {
-      summary.innerHTML = `Selected Slot: <strong>${activeSlot}</strong> (Now select a date)`;
-    }
-  }
-
-  function confirmBooking() {
-    if (!activeDate || !activeSlot) return;
-
-    if (STRIPE_PAYMENT_URL.includes('YOUR_STRIPE_LINK_HERE')) {
-      alert(`Connecting to Stripe Checkout...\n\nSelected: ${activeDate} @ ${activeSlot}\n\n(Replace 'YOUR_STRIPE_LINK_HERE' in index.html with your actual Stripe Payment Link URL).`);
-    } else {
-      // Pass the selected appointment details to Stripe as a reference parameter
-      const targetUrl = `${STRIPE_PAYMENT_URL}?client_reference_id=${encodeURIComponent(activeDate + ' - ' + activeSlot)}`;
-      window.location.href = targetUrl;
-    }
-  }
-</script>
-    </div>
-
-  </div>
-
-  <!-- Bottom Action Bar -->
-  <div style="padding: 1rem 1.5rem; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-    <div id="selectionSummary" style="font-size: 0.9rem; color: #475569;">
-      Select a date and time slot above to activate booking.
-    </div>
-    <button id="bookBtn" type="button" disabled onclick="confirmBooking()" style="background: #94a3b8; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: not-allowed; transition: all 0.2s;">
-      1-Click Schedule ($499 Total)
-    </button>
-  </div>
-</div>
-
-<script>
-  let activeDate = null;
-  let activeSlot = null;
-  let billingType = 'oneTime'; // Default to One-Time
-
-  function setBillingType(type) {
-    billingType = type;
-    const btnOneTime = document.getElementById('planOneTime');
-    const btnSub = document.getElementById('planSub');
-
-    if (type === 'oneTime') {
-      btnOneTime.style.background = '#ffffff';
-      btnOneTime.style.color = '#0f172a';
-      btnOneTime.style.boxShadow = '0 1px 2px rgba(0,0,0,0.05)';
-      btnOneTime.style.fontWeight = '600';
-
-      btnSub.style.background = 'transparent';
-      btnSub.style.color = '#64748b';
-      btnSub.style.boxShadow = 'none';
-      btnSub.style.fontWeight = '500';
-    } else {
-      btnSub.style.background = '#ffffff';
-      btnSub.style.color = '#0f172a';
-      btnSub.style.boxShadow = '0 1px 2px rgba(0,0,0,0.05)';
-      btnSub.style.fontWeight = '600';
-
-      btnOneTime.style.background = 'transparent';
-      btnOneTime.style.color = '#64748b';
-      btnOneTime.style.boxShadow = 'none';
-      btnOneTime.style.fontWeight = '500';
-    }
-    updateStatus();
-  }
-
-  function selectDate(el, dateStr) {
-    document.querySelectorAll('.date-cell').forEach(d => {
-      d.style.background = '#ffffff';
-      d.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeDate = dateStr;
-    updateStatus();
-  }
-
-  function selectSlot(el, slotStr) {
-    document.querySelectorAll('.slot-btn').forEach(b => {
-      b.style.background = '#ffffff';
-      b.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeSlot = slotStr;
-    updateStatus();
-  }
-
-  function updateStatus() {
-    const summary = document.getElementById('selectionSummary');
-    const btn = document.getElementById('bookBtn');
-    const amount = billingType === 'oneTime' ? '$499 Total' : '$798 Total ($499 + $299/mo)';
-
-    btn.innerText = `1-Click Schedule (${amount})`;
-
-    if (activeDate && activeSlot) {
-      summary.innerHTML = `<span style="color: #059669; font-weight: 600;">Selected:</span> ${activeDate} @ ${activeSlot} (${billingType === 'oneTime' ? 'One-Time Service' : 'Monthly License'})`;
-      btn.disabled = false;
-      btn.style.background = '#059669';
-      btn.style.cursor = 'pointer';
-    } else if (activeDate) {
-      summary.innerHTML = `Selected Date: <strong>${activeDate}</strong> (Now select a routing block)`;
-    } else if (activeSlot) {
-      summary.innerHTML = `Selected Slot: <strong>${activeSlot}</strong> (Now select a date)`;
-    }
-  }
-
-  function confirmBooking() {
-    if (!activeDate || !activeSlot) return;
-
-    // Direct to the corresponding Stripe checkout link:
-    const stripeOneTimeUrl = 'https://buy.stripe.com/YOUR_ONE_TIME_LINK';
-    const stripeSubUrl = 'https://buy.stripe.com/YOUR_SUBSCRIPTION_LINK';
-
-    const priceText = billingType === 'oneTime' ? '$499 (One-Time Service)' : '$798 ($499 Setup + $299 First Month)';
-    
-    alert(`Dispatch Scheduled!\n\nDate: ${activeDate}\nRouting Window: ${activeSlot}\nType: ${billingType === 'oneTime' ? 'One-Time Service' : 'Monthly Subscription'}\nTotal: ${priceText}`);
-  }
-</script>
-    </div>
-
-  </div>
-
-  <!-- Bottom Bar with Summary & Active Button -->
-  <div style="padding: 1rem 1.5rem; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-    <div id="selectionSummary" style="font-size: 0.9rem; color: #475569;">
-      Select a date and time slot above to activate booking & payment.
-    </div>
-    <button id="bookBtn" type="button" disabled onclick="confirmBooking()" style="background: #94a3b8; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: not-allowed; transition: all 0.2s;">
-      1-Click Schedule & Pay ($798 Total)
-    </button>
-  </div>
-</div>
-
-<!-- JavaScript Logic -->
-<script>
-  let activeDate = null;
-  let activeSlot = null;
-
-  function selectDate(el, dateStr) {
-    document.querySelectorAll('.date-cell').forEach(d => {
-      d.style.background = '#ffffff';
-      d.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeDate = dateStr;
-    updateStatus();
-  }
-
-  function selectSlot(el, slotStr) {
-    document.querySelectorAll('.slot-btn').forEach(b => {
-      b.style.background = '#ffffff';
-      b.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeSlot = slotStr;
-    updateStatus();
-  }
-
-  function updateStatus() {
-    const summary = document.getElementById('selectionSummary');
-    const btn = document.getElementById('bookBtn');
-
-    if (activeDate && activeSlot) {
-      summary.innerHTML = `<span style="color: #059669; font-weight: 600;">Selected:</span> ${activeDate} @ ${activeSlot}`;
-      btn.disabled = false;
-      btn.style.background = '#059669';
-      btn.style.cursor = 'pointer';
-    } else if (activeDate) {
-      summary.innerHTML = `Selected Date: <strong>${activeDate}</strong> (Now select a routing block)`;
-    } else if (activeSlot) {
-      summary.innerHTML = `Selected Slot: <strong>${activeSlot}</strong> (Now select a date)`;
-    }
-  }
-
-  function confirmBooking() {
-    if (!activeDate || !activeSlot) return;
-    
-    // REPLACE THIS URL with your Stripe Payment Link once created:
-    const stripePaymentUrl = 'https://buy.stripe.com/YOUR_LINK_HERE';
-    
-    // If you haven't set a Stripe link yet, it shows an instant alert confirmation:
-    if (stripePaymentUrl.includes('YOUR_LINK_HERE')) {
-      alert(`Dispatch Scheduled!\n\nDate: ${activeDate}\nTime Slot: ${activeSlot}\n\nTotal Due: $798 ($499 Setup + $299 First Month)\n\n(Connect your Stripe link in index.html to collect live credit card payments directly!)`);
-    } else {
-      window.location.href = stripePaymentUrl;
-    }
-  }
-</script>
-    </div>
-
-  </div>
-
-  <!-- Bottom Action Bar -->
-  <div style="padding: 1rem 1.5rem; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-    <div id="selectionSummary" style="font-size: 0.9rem; color: #475569;">
-      Select a date and time slot above to activate booking & payment.
-    </div>
-    <button id="bookBtn" disabled onclick="confirmBooking()" style="background: #94a3b8; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; cursor: not-allowed; transition: all 0.2s;">
-      1-Click Schedule & Pay ($798 Total)
-    </button>
-  </div>
-</div>
-
-<script>
-  let activeDate = null;
-  let activeSlot = null;
-
-  function selectDate(el, dateStr) {
-    document.querySelectorAll('.date-cell').forEach(d => {
-      d.style.background = '#ffffff';
-      d.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeDate = dateStr;
-    updateStatus();
-  }
-
-  function selectSlot(el, slotStr) {
-    document.querySelectorAll('.slot-btn').forEach(b => {
-      b.style.background = '#ffffff';
-      b.style.borderColor = '#e2e8f0';
-    });
-    el.style.background = '#d1fae5';
-    el.style.borderColor = '#059669';
-    activeSlot = slotStr;
-    updateStatus();
-  }
-
-  function updateStatus() {
-    const summary = document.getElementById('selectionSummary');
-    const btn = document.getElementById('bookBtn');
-
-    if (activeDate && activeSlot) {
-      summary.innerHTML = `<span style="color: #059669; font-weight: 600;">Selected:</span> ${activeDate} @ ${activeSlot}`;
-      btn.disabled = false;
-      btn.style.background = '#059669';
-      btn.style.cursor = 'pointer';
-    } else if (activeDate) {
-      summary.innerHTML = `Selected Date: <strong>${activeDate}</strong> (Now select a routing block)`;
-    } else if (activeSlot) {
-      summary.innerHTML = `Selected Slot: <strong>${activeSlot}</strong> (Now select a date)`;
-    }
-  }
-
-  function confirmBooking() {
-    // Connect your real payment link here (e.g., Stripe Checkout / Payment Gateway)
-    alert(`Redirecting to Payment Gateway...\n\nSelected Date: ${activeDate}\nRouting Window: ${activeSlot}\n\nTotal Due: $798 ($499 Setup + $299 First Month)`);
-  }
-</script>
-Deployment Steps
-Replace your <div class="candidtime-container"> with the code above.
-
-Push to GitHub:
-
-Bash
-git add index.html
-</div>
-  <!-- B2B Informational Overview Header -->
-  <div class="b2b-info-banner">
-    
-<!-- SINGLE FAQ & TERMS OF SERVICE SECTION -->
-<div class="site-footer-sections" style="max-width: 900px; margin: 4rem auto 2rem auto; font-family: system-ui, -apple-system, sans-serif;">
-  
-  <!-- FAQ Section -->
-  <section id="faq">
-    <h2 style="font-size: 1.5rem; font-weight: 700; color: #0f172a; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-      <span style="display: inline-block; width: 10px; height: 22px; background-color: #059669; border-radius: 2px;"></span>
-      Frequently Asked Questions
-    </h2>
-    <p style="font-size: 0.95rem; color: #475569; margin-top: 0; margin-bottom: 1.5rem;">
-      Click any question below to reveal detailed technical and operational information.
-    </p>
-
-    <div style="display: flex; flex-direction: column; gap: 1rem;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 8px; background: #ffffff; overflow: hidden;">
-        <button onclick="toggleFaq(this)" style="width: 100%; padding: 1.2rem; background: #ffffff; border: none; text-align: left; font-size: 1rem; font-weight: 600; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-          <span>How does the setup process work for trade companies?</span>
-          <span style="color: #059669; font-size: 1.25rem; font-weight: bold;">+</span>
-        </button>
-        <div class="faq-answer" style="display: none; padding: 1rem 1.2rem 1.2rem 1.2rem; background: #f8fafc; border-top: 1px solid #e2e8f0; color: #475569; font-size: 0.95rem; line-height: 1.6;">
-          Once activated, our technical architects configure your custom CandidTime™ scheduling and routing infrastructure directly into your existing operational pipeline within 48 to 72 hours.
-        </div>
-      </div>
-
-      <div style="border: 1px solid #e2e8f0; border-radius: 8px; background: #ffffff; overflow: hidden;">
-        <button onclick="toggleFaq(this)" style="width: 100%; padding: 1.2rem; background: #ffffff; border: none; text-align: left; font-size: 1rem; font-weight: 600; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-          <span>Is there a contract or long-term commitment?</span>
-          <span style="color: #059669; font-size: 1.25rem; font-weight: bold;">+</span>
-        </button>
-        <div class="faq-answer" style="display: none; padding: 1rem 1.2rem 1.2rem 1.2rem; background: #f8fafc; border-top: 1px solid #e2e8f0; color: #475569; font-size: 0.95rem; line-height: 1.6;">
-          No. We offer a flat production license structure with a fixed monthly rate (<strong style="color: #059669;">$299/mo</strong>) and a one-time setup fee (<strong style="color: #059669;">$499</strong>). You can exit or pause your system license loop at any time.
-        </div>
-      </div>
-
-      <div style="border: 1px solid #e2e8f0; border-radius: 8px; background: #ffffff; overflow: hidden;">
-        <button onclick="toggleFaq(this)" style="width: 100%; padding: 1.2rem; background: #ffffff; border: none; text-align: left; font-size: 1rem; font-weight: 600; color: #0f172a; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
-          <span>How does CandidTime™ handle dispatch routing for field technicians?</span>
-          <span style="color: #059669; font-size: 1.25rem; font-weight: bold;">+</span>
-        </button>
-        <div class="faq-answer" style="display: none; padding: 1rem 1.2rem 1.2rem 1.2rem; background: #f8fafc; border-top: 1px solid #e2e8f0; color: #475569; font-size: 0.95rem; line-height: 1.6;">
-          The system automatically matches real-time customer bookings against active operator zones in NYC, Nassau, and Suffolk, placing requests directly into available 24/7 routing blocks without human dispatch overhead.
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Terms of Service Section -->
-  <section id="terms" style="margin-top: 3rem;">
-    <h2 style="font-size: 1.5rem; font-weight: 700; color: #0f172a; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
-      <span style="display: inline-block; width: 10px; height: 22px; background-color: #059669; border-radius: 2px;"></span>
-      Terms of Service
-    </h2>
-    <p style="font-size: 0.95rem; color: #475569; margin-top: 0; margin-bottom: 1.5rem;">
-      Operating agreement and system usage guidelines for Vortex Sonic Metrics LLC assets.
-    </p>
-
-    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #059669; border-radius: 8px; padding: 1.8rem;">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
-        <div>
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; color: #0f172a;"><span style="color: #059669;">01.</span> License Allocation</h4>
-          <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.5;">
-            Upon payment of the <strong style="color: #059669;">$499 Setup Fee</strong> and recurring <strong style="color: #059669;">$299/month license fee</strong>, Vortex Sonic Metrics LLC grants a non-exclusive license to access and run the operational scheduling and automated routing pipeline.
-          </p>
-        </div>
-
-        <div>
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; color: #0f172a;"><span style="color: #059669;">02.</span> Cancellation & Refund Policy</h4>
-          <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.5;">
-            <strong>Subscription License:</strong> You may cancel your $299/mo subscription at any time. Cancellations take effect at the end of the current billing cycle, and recurring fees are non-refundable.<br><br>
-            <strong>Setup Fee:</strong> The $499 Setup Fee covers initial technical architecture configuration and becomes non-refundable once system setup begins.<br><br>
-            <strong>Dispatch Appointments:</strong> Scheduled CandidTime™ dispatch slots canceled less than 24 hours prior to the booked window are subject to a late-cancellation administrative fee.
-          </p>
-        </div>
-
-        <div>
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; color: #0f172a;"><span style="color: #059669;">03.</span> Security & Uptime</h4>
-          <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.5;">
-            Vortex Sonic Metrics LLC maintains a zero-overhead, highly resilient cloud architecture aiming for maximum runtime availability for live customer scheduling and routing gateway processing.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- Scripts -->
-<script>
-  let activeDate = null;
-  let activeSlot = null;
-
-  function selectDate(el, dateStr) {
-    document.querySelectorAll('.calendar-picker div').forEach(d => d.style.background = '#fff');
-    el.style.background = '#ecfdf5';
-    activeDate = dateStr;
-    updateStatus();
-  }
-
-  function selectSlot(el, slotStr) {
-    activeSlot = slotStr;
-    updateStatus();
-  }
-
-  function updateStatus() {
-    const summary = document.getElementById('selectionSummary');
-  
+</body>
+</html>
