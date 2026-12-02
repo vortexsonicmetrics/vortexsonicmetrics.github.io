@@ -5,177 +5,296 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Candid Schedule | Vortexsonicmetrics LLC</title>
     <style>
-        /* Retro Blue & Silver Corporate Theme */
+        /* Modern, Inviting Navy & Slate Corporate Theme */
+        * {
+            box-sizing: border-box;
+        }
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #FFFFFF;
-            color: #333333;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #F4F7FA;
+            color: #2D3748;
             margin: 0;
             padding: 0;
-        }
-        .header-table {
-            border-bottom: 3px double #003366;
-            background-color: #F0F2F5;
+            line-height: 1.6;
              }
-        .header-table a {
-            color: #003366;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .header-table a:hover {
-            text-decoration: underline;
-        }
-        .main-body {
-            min-height: 500px;
-        }
-        .profile-pic {
-            border: 2px solid #003366;
-            padding: 2px;
+        /* Top Navigation Bar */
+        .navbar {
             background-color: #FFFFFF;
+            border-bottom: 1px solid #E2E8F0;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
         }
-        /* Portal Control Panel Styling */
-        .portal-panel {
-            background-color: #F0F2F5;
-            border: 1px solid #CCCCCC;
-            padding: 15px;
+        .brand-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #0F294A;
+            letter-spacing: -0.5px;
+        }
+        .brand-sub {
+            font-size: 13px;
+            color: #64748B;
+            display: block;
+        }
+        .nav-links a {
+            color: #1E3A8A;
+             text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-left: 24px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: #2563EB;
+        }
+
+        /* Welcome Hero Banner */
+        .hero {
+            background: linear-gradient(135deg, #0F294A 0%, #1E40AF 100%);
+            color: #FFFFFF;
+            padding: 45px 40px;
+            text-align: center;
+        }
+        .hero h1 {
+            margin: 0 0 12px 0;
+            font-size: 32px;
+            font-weight: 700;
+        }
+        .hero p {
+            margin: 0 auto;
+            max-width: 680px;
+            font-size: 16px;
+            color: #E2E8F0;
+        }
+         /* Main Two-Column Container */
+        .container {
+            max-width: 1200px;
+            margin: 35px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .left-col {
+            flex: 1 1 580px;
+        }
+        .right-col {
+            flex: 1 1 440px;
+        }
+         /* Clean White Cards */
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 4px 12px rgba(15, 41, 74, 0.06);
+            border: 1px solid #E2E8F0;
+            margin-bottom: 24px;
+        }
+        .card h2 {
+            color: #0F294A;
+            margin-top: 0;
+            font-size: 22px;
+        }
+
+        /* Human Faces Gallery Row */
+        .people-grid {
+            display: flex;
+            gap: 16px;
+            margin: 22px 0;
+            flex-wrap: wrap;
+        }
+        .person-card {
+            flex: 1 1 220px;
+            background-color: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+        }
+        .person-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        .person-caption {
+            padding: 12px 14px;
+            font-size: 13px;
+            color: #334155;
+        }
+        .person-caption strong {
+            display: block;
+            color: #0F294A;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+.feature-list {
+            padding-left: 18px;
+            margin: 15px 0 0 0;
+        }
+        .feature-list li {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        /* Calm, Professional Policy Box */
+        .policy-card {
+            background-color: #F8FAFC;
+            border-left: 4px solid #2563EB;
+            border-radius: 8px;
+            padding: 18px 20px;
+            font-size: 14px;
+            color: #334155;
+        }
+        .policy-card strong {
+            color: #0F294A;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+        /* Interactive Gateway Buttons */
+        .gateway-header {
             text-align: center;
             margin-bottom: 20px;
         }
-        .portal-btn {
-            padding: 10px 20px;
-            color: white;
-            font-weight: bold;
-            text-decoration: none;
-            border: 2px outset #CCCCCC;
-            margin: 0 10px;
-            display: inline-block;
-             cursor: pointer;
+        .gateway-header h3 {
+            margin: 0 0 8px 0;
+            color: #0F294A;
+            font-size: 20px;
         }
-        .btn-medical { background-color: #003366; }
-        .btn-trade { background-color: #4A5568; }
-        .portal-btn:active { border: 2px inset #CCCCCC; }
-        
-        /* Policy Banner */
-        .policy-box {
-            background-color: #FFF5F5;
-            border: 1px solid #FEB2B2;
-            color: #9B2C2C;
-            padding: 10px;
+        .gateway-header p {
+            margin: 0;
+            font-size: 14px;
+            color: #64748B;
+        }
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 18px;
+        }
+        .portal-btn {
+            flex: 1;
+            padding: 14px 18px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.15s, background-color 0.2s;
+        }
+        .portal-btn:hover {
+            transform: translateY(-1px);
+        }
+        .btn-medical {
+            background-color: #1E40AF;
+        }
+        .btn-medical:hover {
+            background-color: #1D4ED8;
+        }
+        .btn-trade {
+            background-color: #0F766E;
+        }
+        .btn-trade:hover {
+            background-color: #0D9488;
+        }
+
+        /* Embedded Booking Frame */
+        .frame-wrapper {
+            border: 1px solid #CBD5E1;
+            border-radius: 10px;
+            overflow: hidden;
+            background-color: #FFFFFF;
+             }
+        .frame-bar {
+            background-color: #0F294A;
+            color: #FFFFFF;
+            padding: 10px 16px;
             font-size: 13px;
-            margin-top: 15px;
+            font-weight: 600;
+        }
+        .placeholder-box {
+            padding: 60px 25px;
+            text-align: center;
+            color: #64748B;
+            font-size: 15px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #0F294A;
+            color: #CBD5E1;
+            text-align: center;
+            padding: 24px 20px;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+        .footer a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+        .footer a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <!-- Top Corporate Header -->
-    <table width="100%" class="header-table" cellpadding="15" cellspacing="0">
-        <tr>
-            <td>
-                <font size="6" color="#003366"><b>Candid Schedule</b></font><br>
-                <font size="2" color="#555555">A Division of Vortexsonicmetrics LLC | Enterprise Scheduling Infrastructure</font>
-            </td>
-            <td align="right" valign="bottom">
-                <font size="2">
-                    <a href="#about">About Our Systems</a> | 
-                    <a href="#portal">Access Portal</a> | 
-                    <a href="faq.html">FAQ</a> | 
-                    <a href="terms.html">Terms &amp; Waiver</a>
-                </font>
-            </td>
-        </tr>
-    </table>
 
-    <!-- Main Content Layout Table -->
-    <table width="100%" cellpadding="20" cellspacing="0" border="0" class="main-body">
-        <tr>
-            <!-- Left Information Column -->
-            <td width="60%" valign="top">
-                <a name="about"></a>
-                <h2>Industry-Standard Client &amp; Patient Dispatch</h2>
-                <p><b>Candid Schedule</b> provides automated, highly structured intake matrices built to protect business timelines. Engineered by <b>Vortexsonicmetrics LLC</b>, our layout is optimized for high readability, ensuring swift operation for medical desk coordinators and field subcontractors alike.</p>
-                 <!-- Image Section with Real Human Smiling -->
-                <table cellpadding="5" cellspacing="0" border="0">
-                    <tr>
-                        <td>
-                            <img src="https://unsplash.com" alt="Professional Staff Smiling" width="320" class="profile-pic">
-                        </td>
-                        <td valign="top" style="padding-left: 15px;">
-                            <font color="#003366"><b>Core Operational Capabilities:</b></font>
-                            <ul>
-                               <li><b>Medical &amp; Dental Recalls:</b> Automatic cyclic recall tracking based on last visit dates for primary care physicals, dental cleanings, specialist follow-ups, and breast mammogram screenings.</li>
-                               <li><b>Trade Dispatches:</b> Rapid site mapping and automated SMS reminders for plumbing, electrical, and structural crews.</li>
-                               <li><b>Revenue Protection:</b> Strict system-enforced same-day cancellation terms.</li>
-                            </ul>
-                        </td>
-                    </tr>
-                </table>
+    <!-- Modern Top Navigation -->
+    <div class="navbar">
+        <div>
+            <span class="brand-title">Candid Schedule</span>
+            <span class="brand-sub">A Division of Vortexsonicmetrics LLC</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about">Our Platform</a>
+            <a href="#portal">Book Setup</a>
+            <a href="faq.html">FAQ</a>
+            <a href="terms.html">Terms &amp; Waiver</a>
+        </div>
+    </div>
 
-                <!-- Strict Same-Day Cancellation Notice -->
-                <div class="policy-box">
-                    <b>SYSTEM DISCLOSURE: Same-Day Cancellation Rules</b><br>
-                    Cancellations processed less than 24 hours prior to the scheduled slot are subject to an immediate processing fee. Patients and clients are permitted a maximum of two automated late fee assessments. Upon a third late event, online modification privileges are permanently suspended, and the account must contact the central office administration directly. See our <a href="terms.html" style="color: #9B2C2C; font-weight: bold;">Terms &amp; Liability Waiver</a> for full details.
+    <!-- Welcoming Hero Section -->
+    <div class="hero">
+        <h1>Simple, Honest Scheduling That Protects Your Time</h1>
+        <p>Built for busy healthcare practices and field trade crews. Automate patient recalls, dispatch technicians smoothly, and put an end to costly last-minute cancellations.</p>
+    </div>
+    <!-- Main Two-Column Content -->
+    <div class="container">
+        
+        <!-- Left Column: Info & Smiling People -->
+        <div class="left-col" id="about">
+            <div class="card">
+                <h2>Loved by Front-Desk &amp; Field Teams Alike</h2>
+                <p>Engineered by <b>Vortexsonicmetrics LLC</b>, <b>Candid Schedule</b> removes the daily stress of phone tag and missed appointments so your staff and technicians can focus on the people they serve.</p>
+                
+                <!-- Smiling Human Faces Section -->
+                <div class="people-grid">
+                    <div class="person-card">
+                        <img src="https://pexels.com" alt="Smiling Medical Professional">
+                        <div class="person-caption">
+                            <strong>Stress-Free Clinic Desks</strong>
+                            "Automated patient recall reminders keep our hygiene and screening schedules full."
+                        </div>
+                    </div>
+                    <div class="person-card">
+                        <img src="https://pexels.com" alt="Smiling Trade Contractor">
+                        <div class="person-caption">
+                            <strong>Reliable Field Dispatches</strong>
+                            "Our crews arrive on time with zero last-minute cancellation surprises."
+                        </div>
+                    </div>
                 </div>
-            </td>
-             <!-- Right Sidebar / Live Operational Booking Portal Column -->
-            <td width="40%" valign="top" bgcolor="#F9F9F9" style="border-left: 1px solid #DDDDDD;">
-                <a name="portal"></a>
-                <div class="portal-panel">
-                    <h3>Interactive Booking Gateway</h3>
-                    <p><font size="2">Select an industry division below to load the secure, real-time intake engine inside this pane.</font></p>
-                    
-                    <!-- Dynamic Buttons -->
-                    <button class="portal-btn btn-medical" onclick="loadPortal('medical')">Medical Portal</button>
-                     <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade Portal</button>
-                </div>
+                <ul class="feature-list">
+                    <li><b>Medical &amp; Dental Recalls:</b> Automatic reminders based on last visit dates for physicals, dental cleanings, specialist checkups, and mammogram screenings.</li>
+                    <li><b>Trade &amp; Crew Dispatch:</b> Fast job-site scheduling and automated SMS reminders for plumbing, electrical, and contracting teams.</li>
+                    <li><b>Fair Revenue Protection:</b> Clear, automated 24-hour cancellation policies that respect your team's schedule.</li>
+                </ul>
+            </div>
 
-                <!-- The Interactive Embedded Iframe Framework -->
-                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#CCCCCC">
-                    <tr>
-                        <td bgcolor="#003366" style="padding: 8px;">
-                            <font color="#FFFFFF" size="2"><b><span id="portal-title">System Ready — Select Portal</span></b></font>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td bgcolor="#FFFFFF">
-                            <iframe id="scheduler-frame" src="about:blank" width="100%" height="500" frameBorder="0" style="display:none; background:#FFFFFF;"></iframe>
-                            
-                            <div id="placeholder-message" style="padding: 40px; text-align: center; color: #777777;">
-                                 <p>&larr; Please click one of the buttons above to run the scheduling portal choice.</p>
-                            </div>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
-
-    <!-- Footer -->
-    <table width="100%" bgcolor="#003366" cellpadding="12" cellspacing="0">
-        <tr>
-            <td align="center">
-                <font size="1" color="#FFFFFF">&copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | <a href="faq.html" style="color: #FFFFFF;">FAQ</a> | <a href="terms.html" style="color: #FFFFFF;">Service Level Agreement &amp; Liability Waiver</a></font>
-            </td>
-        </tr>
-    </table>
-
-    <!-- JavaScript Engine to Switch Choices Natively -->
-    <script>
-        function loadPortal(type) {
-            var frame = document.getElementById('scheduler-frame');
-            var placeholder = document.getElementById('placeholder-message');
-            var title = document.getElementById('portal-title');
-            
-            frame.style.display = "block";
-            placeholder.style.display = "none";
-            if (type === 'medical') {
-                title.innerText = "Medical & Dental Division — Compliance & Recall Consultation";
-                frame.src = "https://cal.com/candid-schedule/medical-portal"; 
-            } else if (type === 'trade') {
-                title.innerText = "Secure Trade Portal (Plumbing, Electrical, & Contracting)";
-                frame.src = "https://cal.com/candid-schedule/trade-portal"; 
-            }
-        }
-    </script>
-
-</body>
-</html>
+            <div class="policy-card">
+                <strong>Clear &amp; Fair Cancellation Policy</strong>
