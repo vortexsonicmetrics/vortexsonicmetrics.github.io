@@ -5,247 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Candid Schedule | Vortexsonicmetrics LLC</title>
     <style>
-        /* Modern, Inviting Navy & Slate Corporate Theme */
-        * {
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #F4F7FA;
-            color: #2D3748;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-             }
-        /* Top Navigation Bar */
-        .navbar {
-            background-color: #FFFFFF;
-            border-bottom: 1px solid #E2E8F0;
-            padding: 18px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .brand-title {
-            font-size: 26px;
-            font-weight: 800;
-            color: #0F294A;
-            letter-spacing: -0.5px;
-        }
-        .brand-sub {
-            font-size: 13px;
-            color: #64748B;
-            display: block;
-        }
-        .nav-links a {
-            color: #1E3A8A;
-             text-decoration: none;
-            font-weight: 600;
-            font-size: 14px;
-            margin-left: 24px;
-            transition: color 0.2s;
-        }
-        .nav-links a:hover {
-            color: #2563EB;
-        }
-
-        /* Welcome Hero Banner */
-        .hero {
-            background: linear-gradient(135deg, #0F294A 0%, #1E40AF 100%);
-            color: #FFFFFF;
-            padding: 45px 40px;
-            text-align: center;
-        }
-        .hero h1 {
-            margin: 0 0 12px 0;
-            font-size: 32px;
-            font-weight: 700;
-        }
-        .hero p {
-            margin: 0 auto;
-            max-width: 680px;
-            font-size: 16px;
-            color: #E2E8F0;
-        }
-         /* Main Two-Column Container */
-        .container {
-            max-width: 1200px;
-            margin: 35px auto;
-            padding: 0 20px;
-            display: flex;
-            gap: 30px;
-            flex-wrap: wrap;
-        }
-        .left-col {
-            flex: 1 1 580px;
-        }
-        .right-col {
-            flex: 1 1 440px;
-        }
-         /* Clean White Cards */
-        .card {
-            background-color: #FFFFFF;
-            border-radius: 12px;
-            padding: 28px;
-            box-shadow: 0 4px 12px rgba(15, 41, 74, 0.06);
-            border: 1px solid #E2E8F0;
-            margin-bottom: 24px;
-        }
-        .card h2 {
-            color: #0F294A;
-            margin-top: 0;
-            font-size: 22px;
-        }
-
-        /* Human Faces Gallery Row */
-        .people-grid {
-            display: flex;
-            gap: 16px;
-            margin: 22px 0;
-            flex-wrap: wrap;
-        }
-        .person-card {
-            flex: 1 1 220px;
-            background-color: #F8FAFC;
-            border: 1px solid #E2E8F0;
-            border-radius: 10px;
-            overflow: hidden;
-            text-align: center;
-        }
-        .person-card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-        }
-        .person-caption {
-            padding: 12px 14px;
-            font-size: 13px;
-            color: #334155;
-        }
-        .person-caption strong {
-            display: block;
-            color: #0F294A;
-            font-size: 14px;
-            margin-bottom: 3px;
-        }
-.feature-list {
-            padding-left: 18px;
-            margin: 15px 0 0 0;
-        }
-        .feature-list li {
-            margin-bottom: 12px;
-            font-size: 15px;
-        }
-
-        /* Calm, Professional Policy Box */
-        .policy-card {
-            background-color: #F8FAFC;
-            border-left: 4px solid #2563EB;
-            border-radius: 8px;
-            padding: 18px 20px;
-            font-size: 14px;
-            color: #334155;
-        }
-        .policy-card strong {
-            color: #0F294A;
-            display: block;
-            margin-bottom: 6px;
-            font-size: 15px;
-        }
-        /* Interactive Gateway Buttons */
-        .gateway-header {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .gateway-header h3 {
-            margin: 0 0 8px 0;
-            color: #0F294A;
-            font-size: 20px;
-        }
-        .gateway-header p {
-            margin: 0;
-            font-size: 14px;
-            color: #64748B;
-        }
-        .btn-group {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            margin-top: 18px;
-        }
-        .portal-btn {
-            flex: 1;
-            padding: 14px 18px;
-            font-size: 15px;
-            font-weight: 600;
-            color: #FFFFFF;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: transform 0.15s, background-color 0.2s;
-        }
-        .portal-btn:hover {
-            transform: translateY(-1px);
-        }
-        .btn-medical {
-            background-color: #1E40AF;
-        }
-        .btn-medical:hover {
-            background-color: #1D4ED8;
-        }
-        .btn-trade {
-            background-color: #0F766E;
-        }
-        .btn-trade:hover {
-            background-color: #0D9488;
-        }
-
-        /* Embedded Booking Frame */
-        .frame-wrapper {
-            border: 1px solid #CBD5E1;
-            border-radius: 10px;
-            overflow: hidden;
-            background-color: #FFFFFF;
-             }
-        .frame-bar {
-            background-color: #0F294A;
-            color: #FFFFFF;
-            padding: 10px 16px;
-            font-size: 13px;
-            font-weight: 600;
-        }
-        .placeholder-box {
-            padding: 60px 25px;
-            text-align: center;
-            color: #64748B;
-            font-size: 15px;
-        }
-
-        /* Footer */
-        .footer {
-            background-color: #0F294A;
-            color: #CBD5E1;
-            text-align: center;
-            padding: 24px 20px;
-            font-size: 13px;
-            margin-top: 40px;
-        }
-        .footer a {
-            color: #FFFFFF;
-            text-decoration: none;
-            margin: 0 8px;
-        }
-        .footer a:hover {
-            text-decoration: underline;
-        }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #F4F7FA; color: #2D3748; margin: 0; line-height: 1.6; }
+        .navbar { background: #FFF; border-bottom: 1px solid #E2E8F0; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .brand-title { font-size: 26px; font-weight: 800; color: #0F294A; }
+        .brand-sub { font-size: 13px; color: #64748B; display: block; }
+        .nav-links a { color: #1E3A8A; text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 24px; }
+        .nav-links a:hover { color: #2563EB; }
+        .hero { background: linear-gradient(135deg, #0F294A 0%, #1E40AF 100%); color: #FFF; padding: 45px 40px; text-align: center; }
+        .hero h1 { margin: 0 0 12px; font-size: 32px; }
+        .hero p { margin: 0 auto; max-width: 680px; font-size: 16px; color: #E2E8F0; }
+        .container { max-width: 1200px; margin: 35px auto; padding: 0 20px; display: flex; gap: 30px; flex-wrap: wrap; }
+        .left-col { flex: 1 1 580px; }
+        .right-col { flex: 1 1 440px; }
+        .card { background: #FFF; border-radius: 12px; padding: 28px; box-shadow: 0 4px 12px rgba(15,41,74,0.06); border: 1px solid #E2E8F0; margin-bottom: 24px; }
+        .card h2 { color: #0F294A; margin-top: 0; font-size: 22px; }
+        .people-grid { display: flex; gap: 16px; margin: 22px 0; flex-wrap: wrap; }
+        .person-card { flex: 1 1 220px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; overflow: hidden; text-align: center; }
+        .person-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+        .person-caption { padding: 12px 14px; font-size: 13px; color: #334155; }
+        .person-caption strong { display: block; color: #0F294A; font-size: 14px; margin-bottom: 3px; }
+        .feature-list { padding-left: 18px; margin: 15px 0 0; }
+        .feature-list li { margin-bottom: 12px; font-size: 15px; }
+        .policy-card { background: #F8FAFC; border-left: 4px solid #2563EB; border-radius: 8px; padding: 18px 20px; font-size: 14px; color: #334155; }
+        .policy-card strong { color: #0F294A; display: block; margin-bottom: 6px; font-size: 15px; }
+        .gateway-header { text-align: center; margin-bottom: 20px; }
+        .gateway-header h3 { margin: 0 0 8px; color: #0F294A; font-size: 20px; }
+        .gateway-header p { margin: 0; font-size: 14px; color: #64748B; }
+        .btn-group { display: flex; gap: 12px; justify-content: center; margin-top: 18px; }
+        .portal-btn { flex: 1; padding: 14px 18px; font-size: 15px; font-weight: 600; color: #FFF; border: none; border-radius: 8px; cursor: pointer; }
+        .btn-medical { background: #1E40AF; }
+        .btn-trade { background: #0F766E; }
+        .frame-wrapper { border: 1px solid #CBD5E1; border-radius: 10px; overflow: hidden; background: #FFF; }
+        .frame-bar { background: #0F294A; color: #FFF; padding: 10px 16px; font-size: 13px; font-weight: 600; }
+        .placeholder-box { padding: 60px 25px; text-align: center; color: #64748B; font-size: 15px; }
+        .footer { background: #0F294A; color: #CBD5E1; text-align: center; padding: 24px 20px; font-size: 13px; margin-top: 40px; }
+        .footer a { color: #FFF; text-decoration: none; margin: 0 8px; }
     </style>
 </head>
 <body>
-
-    <!-- Modern Top Navigation -->
-    <div class="navbar">
+ <div class="navbar">
         <div>
             <span class="brand-title">Candid Schedule</span>
             <span class="brand-sub">A Division of Vortexsonicmetrics LLC</span>
@@ -258,21 +57,17 @@
         </div>
     </div>
 
-    <!-- Welcoming Hero Section -->
     <div class="hero">
         <h1>Simple, Honest Scheduling That Protects Your Time</h1>
         <p>Built for busy healthcare practices and field trade crews. Automate patient recalls, dispatch technicians smoothly, and put an end to costly last-minute cancellations.</p>
     </div>
-    <!-- Main Two-Column Content -->
+
     <div class="container">
-        
-        <!-- Left Column: Info & Smiling People -->
         <div class="left-col" id="about">
             <div class="card">
                 <h2>Loved by Front-Desk &amp; Field Teams Alike</h2>
                 <p>Engineered by <b>Vortexsonicmetrics LLC</b>, <b>Candid Schedule</b> removes the daily stress of phone tag and missed appointments so your staff and technicians can focus on the people they serve.</p>
                 
-                <!-- Smiling Human Faces Section -->
                 <div class="people-grid">
                     <div class="person-card">
                         <img src="https://pexels.com" alt="Smiling Medical Professional">
@@ -289,6 +84,7 @@
                         </div>
                     </div>
                 </div>
+
                 <ul class="feature-list">
                     <li><b>Medical &amp; Dental Recalls:</b> Automatic reminders based on last visit dates for physicals, dental cleanings, specialist checkups, and mammogram screenings.</li>
                     <li><b>Trade &amp; Crew Dispatch:</b> Fast job-site scheduling and automated SMS reminders for plumbing, electrical, and contracting teams.</li>
@@ -298,3 +94,52 @@
 
             <div class="policy-card">
                 <strong>Clear &amp; Fair Cancellation Policy</strong>
+                To respect our partners' schedules, cancellations made less than 24 hours before a scheduled appointment trigger an automated processing fee. Accounts are allowed up to two late-fee assessments; upon a third late cancellation, online self-booking is paused and future visits are coordinated directly through the central office. Review our <a href="terms.html" style="color: #1E40AF; font-weight: 600;">Terms &amp; Liability Waiver</a> for full details.
+            </div>
+        </div>
+         <div class="right-col" id="portal">
+            <div class="card">
+                <div class="gateway-header">
+                    <h3>Get Started Online</h3>
+                    <p>Choose your industry below to open our live scheduling calendar.</p>
+                    <div class="btn-group">
+                        <button class="portal-btn btn-medical" onclick="loadPortal('medical')">Medical &amp; Dental</button>
+                        <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade &amp; Contracting</button>
+                    </div>
+                </div>
+
+                <div class="frame-wrapper">
+                    <div class="frame-bar">
+                        <span id="portal-title">Ready — Select Your Industry Above</span>
+                    </div>
+                    <iframe id="scheduler-frame" src="about:blank" width="100%" height="520" frameBorder="0" style="display:none; background:#FFFFFF;"></iframe>
+                    <div id="placeholder-message" class="placeholder-box">
+                        Click <b>Medical &amp; Dental</b> or <b>Trade &amp; Contracting</b> above to view open times and schedule your onboarding.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="footer">
+        &copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | 
+        <a href="faq.html">FAQ</a> | 
+        <a href="terms.html">Service Level Agreement &amp; Liability Waiver</a>
+    </div>
+     <script>
+        function loadPortal(type) {
+            var frame = document.getElementById('scheduler-frame');
+            var placeholder = document.getElementById('placeholder-message');
+            var title = document.getElementById('portal-title');
+            frame.style.display = "block";
+            placeholder.style.display = "none";
+            if (type === 'medical') {
+                title.innerText = "Medical & Dental Division — Recall & Compliance Consultation";
+                frame.src = "https://cal.com"; 
+            } else if (type === 'trade') {
+                title.innerText = "Trade & Contracting Division — Dispatch & Onboarding";
+                frame.src = "https://cal.com"; 
+            }
+        }
+    </script>
+    </body>
+</html>
