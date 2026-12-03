@@ -3,91 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frequently Asked Questions | Candid Schedule</title>
+    <title>FAQ | Candid Schedule — Vortexsonicmetrics LLC</title>
     <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #FFFFFF;
-            color: #333333;
-            margin: 0;
-            padding: 0;
-        }
-        .header-table {
-            border-bottom: 3px double #003366;
-            background-color: #F0F2F5;
-        }
-        .content-box {
-            max-width: 800px;
-            margin: 30px auto;
-            padding: 25px;
-            border: 1px solid #CCCCCC;
-            background-color: #FAFAFA;
-            line-height: 1.6;
-             }
-        h2 { color: #003366; margin-top: 0; }
-        .faq-item {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid #DDDDDD;
-        }
-        .faq-q {
-            color: #003366;
-            font-weight: bold;
-            font-size: 16px;
-            margin-bottom: 5px;
-        }
-    </style>
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #F4F7FA; color: #2D3748; margin: 0; line-height: 1.6; }
+        .navbar { background: #FFF; border-bottom: 1px solid #E2E8F0; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .brand-title { font-size: 26px; font-weight: 800; color: #0F294A; }
+        .brand-sub { font-size: 13px; color: #64748B; display: block; }
+        .nav-links a { color: #1E3A8A; text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 24px; }
+        .nav-links a:hover { color: #2563EB; }
+        .hero { background: linear-gradient(135deg, #0F294A 0%, #1E40AF 100%); color: #FFF; padding: 40px; text-align: center; }
+        .hero h1 { margin: 0 0 10px; font-size: 30px; }
+        .hero p { margin: 0 auto; max-width: 650px; font-size: 16px; color: #E2E8F0; }
+        .container { max-width: 900px; margin: 35px auto; padding: 0 20px; }
+        .card { background: #FFF; border-radius: 12px; padding: 26px 30px; box-shadow: 0 4px 12px rgba(15,41,74,0.06); border: 1px solid #E2E8F0; margin-bottom: 20px; }
+        .card h3 { color: #0F294A; margin-top: 0; margin-bottom: 10px; font-size: 19px; }
+        .card p { margin: 0; font-size: 15px; color: #334155; }
+        .cta-box { text-align: center; margin-top: 30px; }
+        .btn-back { display: inline-block; background: #1E40AF; color: #FFF; padding: 13px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
+        .btn-back:hover { background: #1D4ED8; }
+        .footer { background: #0F294A; color: #CBD5E1; text-align: center; padding: 24px 20px; font-size: 13px; margin-top: 50px; }
+        .footer a { color: #FFF; text-decoration: none; margin: 0 8px; }
+        </style>
 </head>
 <body>
 
-    <table width="100%" class="header-table" cellpadding="15" cellspacing="0">
-        <tr>
-            <td>
-                <font size="5" color="#003366"><b>Candid Schedule</b></font><br>
-                <font size="2" color="#555555">A Division of Vortexsonicmetrics LLC | Enterprise Scheduling Infrastructure</font>
-            </td>
-            <td align="right">
-                <a href="index.html" style="color: #003366; font-weight: bold; text-decoration: none;">&larr; Return to Main Portal</a>
-            </td>
-              </tr>
-    </table>
+    <div class="navbar">
+        <div>
+            <span class="brand-title">Candid Schedule</span>
+            <span class="brand-sub">A Division of Vortexsonicmetrics LLC</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#portal">Book Setup</a>
+            <a href="faq.html">FAQ</a>
+            <a href="terms.html">Terms &amp; Waiver</a>
+        </div>
+    </div>
+     <div class="hero">
+        <h1>Frequently Asked Questions</h1>
+        <p>Clear answers on how Candid Schedule protects your calendar, automates reminders, and handles cancellations.</p>
+    </div>
 
-    <div class="content-box">
-        <h2>Frequently Asked Questions (FAQ)</h2>
-        <p><i>Operational Guidelines for Trade Contractors &amp; Clinical Administrators</i></p>
-
-        <div class="faq-item">
-            <div class="faq-q">1. How does the 24-hour same-day cancellation policy work?</div>
-            <div>When a client or patient books a slot, their payment method is securely stored via Stripe. If they cancel less than 24 hours before the appointment, the system automatically charges the flat late fee.</div>
+    <div class="container">
+        <div class="card">
+            <h3>1. How does Candid Schedule work for Medical &amp; Dental offices?</h3>
+            <p>Our platform tracks patient visit intervals automatically and sends timely recall reminders for routine physicals, dental cleanings, specialist follow-ups, and preventive screenings. Front-desk teams spend less time making manual phone calls while keeping exam rooms consistently booked.</p>
         </div>
 
-        <div class="faq-item">
-            <div class="faq-q">2. What happens after two late cancellations?</div>
-            <div>Our system tracks cancellation history automatically. After two (2) late-fee penalties, a third late cancellation triggers a permanent online lockout. The client can no longer book or modify appointments online and must call the business office directly.</div>
+        <div class="card">
+            <h3>2. How does it help Plumbing, Electrical, and Contracting crews?</h3>
+            <p>Field teams receive structured job-site bookings with clear arrival windows and automated SMS reminders sent directly to property owners. This eliminates wasted trips, double-bookings, and last-minute schedule gaps.</p>
         </div>
 
-        <div class="faq-item">
-            <div class="faq-q">3. How does Candid Schedule help plumbing and electrical contractors?</div>
-            <div>Trade businesses use our Trade Portal to route field crews, send automated text reminders before a technician arrives, and protect revenue when customers cancel after a truck has already been dispatched.</div>
-        </div>
-            <div class="faq-item">
-            <div class="faq-q">4. How do medical, dental, and specialist clinics use the automated recall feature?</div>
-            <div>Clinics use our platform to track preventative care timelines based on a patient's last visitation date. The system sends secure reminders when patients are due for 6-month dental cleanings, annual primary care physicals, specialist checkups, or routine breast mammograms.</div>
+        <div class="card">
+            <h3>3. How does the 24-hour late cancellation policy work?</h3>
+            <p>Appointments modified or canceled less than 24 hours before the scheduled start time automatically trigger a standard processing fee. Each account is permitted up to two late-cancellation assessments. Upon a third late event, online self-scheduling is paused and future appointments must be arranged directly through central office administration.</p>
         </div>
 
-        <div class="faq-item" style="border-bottom: none;">
-            <div class="faq-q">5. Is my clinic's patient data protected?</div>
-            <div>Yes. Healthcare partners must sign a formal Business Associate Agreement (BAA) with Vortexsonicmetrics LLC before onboarding active patient records. No sensitive patient health data is ever sent through unencrypted text messages.</div>
+        <div class="card">
+            <h3>4. Are there long-term contracts or setup fees?</h3>
+            <p>No. All subscription plans are billed month-to-month through Stripe with zero long-term lock-in contracts. You can upgrade, downgrade, or cancel your subscription at any time by contacting <b>info@vortexsonicmetrics.com</b>.</p>
+        </div>
+         <div class="card">
+            <h3>5. How is sensitive customer and patient data protected?</h3>
+            <p>Vortexsonicmetrics LLC utilizes encrypted payment processing via Stripe and strictly limits intake forms to non-clinical scheduling details. Clients and patients should never submit private medical records, diagnoses, or Social Security numbers into general booking fields.</p>
+        </div>
+
+        <div class="cta-box">
+            <a href="index.html#portal" class="btn-back">Return to Booking Portal</a>
         </div>
     </div>
 
-    <table width="100%" bgcolor="#003366" cellpadding="12" cellspacing="0">
-        <tr>
-            <td align="center">
-                <font size="1" color="#FFFFFF">&copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | <a href="index.html" style="color: #FFFFFF;">Main Portal</a> | <a href="terms.html" style="color: #FFFFFF;">Terms &amp; Waiver</a></font>
-            </td>
-        </tr>
-    </table>
+    <div class="footer">
+        &copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | 
+        <a href="index.html">Home</a> | 
+        <a href="terms.html">Service Level Agreement &amp; Liability Waiver</a>
+    </div>
 
 </body>
 </html>
