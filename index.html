@@ -38,18 +38,19 @@
         .btn-trade { background: #0F766E; }
         .frame-wrapper { border: 1px solid #CBD5E1; border-radius: 10px; overflow: hidden; background: #FFF; }
         .frame-bar { background: #0F294A; color: #FFF; padding: 10px 16px; font-size: 13px; font-weight: 600; }
-        .placeholder-box { padding: 60px 25px; text-align: center; color: #64748B; font-size: 15px; }
+         .placeholder-box { padding: 60px 25px; text-align: center; color: #64748B; font-size: 15px; }
         .footer { background: #0F294A; color: #CBD5E1; text-align: center; padding: 24px 20px; font-size: 13px; margin-top: 40px; }
         .footer a { color: #FFF; text-decoration: none; margin: 0 8px; }
     </style>
 </head>
 <body>
- <div class="navbar">
+
+    <div class="navbar">
         <div>
             <span class="brand-title">Candid Schedule</span>
             <span class="brand-sub">A Division of Vortexsonicmetrics LLC</span>
         </div>
-        <div class="nav-links">
+           <div class="nav-links">
             <a href="#about">Our Platform</a>
             <a href="#portal">Book Setup</a>
             <a href="faq.html">FAQ</a>
@@ -58,7 +59,7 @@
     </div>
 
     <div class="hero">
-        <h1>Simple, Honest Scheduling That Protects Your Time</h1>
+         <h1>Simple, Honest Scheduling That Protects Your Time</h1>
         <p>Built for busy healthcare practices and field trade crews. Automate patient recalls, dispatch technicians smoothly, and put an end to costly last-minute cancellations.</p>
     </div>
 
@@ -76,17 +77,10 @@
                             "Automated patient recall reminders keep our hygiene and screening schedules full."
                         </div>
                     </div>
+                     </div>
+                    </div>
                     <div class="person-card">
                         <img src="trade.jpg" alt="Trade contractor focused on job site schedule">
-                        <div class="person-caption">
-                            <strong>Reliable Field Dispatches</strong>
-                            "Our crews arrive on time with zero last-minute cancellation surprises."
-                        </div>
-                    </div>
-                </div>
-                
-                    <div class="person-card">
-                        <img src="https://pexels.com" alt="Smiling Trade Contractor">
                         <div class="person-caption">
                             <strong>Reliable Field Dispatches</strong>
                             "Our crews arrive on time with zero last-minute cancellation surprises."
@@ -106,11 +100,12 @@
                 To respect our partners' schedules, cancellations made less than 24 hours before a scheduled appointment trigger an automated processing fee. Accounts are allowed up to two late-fee assessments; upon a third late cancellation, online self-booking is paused and future visits are coordinated directly through the central office. Review our <a href="terms.html" style="color: #1E40AF; font-weight: 600;">Terms &amp; Liability Waiver</a> for full details.
             </div>
         </div>
-         <div class="right-col" id="portal">
+
+        <div class="right-col" id="portal">
             <div class="card">
                 <div class="gateway-header">
                     <h3>Get Started Online</h3>
-                    <p>Choose your industry below to open our live scheduling calendar.</p>
+                     <p>Choose your industry below to open our live scheduling calendar.</p>
                     <div class="btn-group">
                         <button class="portal-btn btn-medical" onclick="loadPortal('medical')">Medical &amp; Dental</button>
                         <button class="portal-btn btn-trade" onclick="loadPortal('trade')">Trade &amp; Contracting</button>
@@ -129,12 +124,13 @@
             </div>
         </div>
     </div>
-<div class="footer">
+  <div class="footer">
         &copy; 2026 Vortexsonicmetrics LLC, dba Candid Schedule. All Rights Reserved. | 
         <a href="faq.html">FAQ</a> | 
         <a href="terms.html">Service Level Agreement &amp; Liability Waiver</a>
     </div>
-     <script>
+
+    <script>
         function loadPortal(type) {
             var frame = document.getElementById('scheduler-frame');
             var placeholder = document.getElementById('placeholder-message');
@@ -150,5 +146,6 @@
             }
         }
     </script>
-    </body>
+
+</body>
 </html>
